@@ -2,7 +2,7 @@
 
 Provides you stats per user: user	user_id	first_date	last_date	join_date	invite_date	total_records	total_messages	photo_messages	sticker_messages	avg_chars_per_message	avg_words_per_message	media_animation	media_audio_file	media_file	media_sticker	media_video_file	media_video_message	media_voice_message
 
-Based on chat export file. How to obtain chat export file: https://telegram.org/blog/export-and-more (make sure you use desktop.telegram.org version of client, other clients would not provide export function).
+Based on chat export file. How to obtain chat export file: https://telegram.org/blog/export-and-more (make sure you use official https://desktop.telegram.org version of client, other clients would not provide export function).
 
 # Usage
 
