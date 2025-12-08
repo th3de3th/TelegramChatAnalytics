@@ -4,6 +4,9 @@ Provides you stats per user: user	user_id	first_date	last_date	join_date	invite_
 
 Based on chat export file. How to obtain chat export file: https://telegram.org/blog/export-and-more (make sure you use official https://desktop.telegram.org version of client, other clients would not provide export function).
 
+Example:
+![stats-example.png](stats-example.png)
+
 # Usage
 
 Required:
